@@ -58,7 +58,7 @@ wget http://c758482.r82.cf2.rackcdn.com/sublime-text_build-3065_i386.deb && sudo
 wget http://c758482.r82.cf2.rackcdn.com/sublime-text_build-3065_amd64.deb && sudo dpkg -i sublime-text_build-3065_amd64.deb
 ### Instalando na versão x86
 wget http://c758482.r82.cf2.rackcdn.com/sublime-text_build-3065_i386.deb && sudo dpkg -i sublime-text_build-3065_i386.deb
-### Setup with Debian (as root):
+### Setup NodeJS with Debian (as root):
 apt-get install curl
 
 curl --silent --location https://deb.nodesource.com/setup_0.12 | bash -
